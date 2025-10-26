@@ -1,10 +1,10 @@
-# PULLUIO
+# PestEnd
 
-A project for [brief description of your project].
+A project for farmers to check the level of pests and risk of infection in plants and to sprinkle pesticides to overcome this.
 
-## Getting Started
 
-### Prerequisites
+
+# Prerequisites
 - [List any prerequisites here]
 
 ### Installation
